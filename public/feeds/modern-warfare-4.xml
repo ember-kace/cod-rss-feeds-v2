@@ -5,10 +5,23 @@
     <description>Official Call of Duty articles tagged Modern Warfare 4, including shared MW4/Warzone announcements. Independently maintained RSS feeds of official Call of Duty content. Activision does not operate or endorse this hosting project.</description>
     <language>en-us</language>
     <atom:link href="https://ember-kace.github.io/cod-rss-feeds-v2/feeds/modern-warfare-4.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 24 Nov 2026 20:23:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:16:30 GMT</lastBuildDate>
     <ttl>15</ttl>
     <generator>Call of Duty Feed Desk</generator>
     <copyright>Original articles and artwork © Activision Publishing, Inc. Feed conversion independently operated.</copyright>
+    <item>
+      <title>Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded</title>
+      <link>https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement</link>
+      <guid isPermaLink="false">urn:cod-rss:39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
+      <dc:creator>Call of Duty Staff</dc:creator>
+      <description><![CDATA[<p>Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg" alt="Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg" alt="Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement">Read the official update</a></p>]]></content:encoded>
+      <category>Modern Warfare 4</category>
+      <category>Warzone</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"/>
+    </item>
     <item>
       <title>How We Built a City in a Billboard for Modern Warfare 4 in Locations Across the Globe</title>
       <link>https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-cod-intel-billboard</link>

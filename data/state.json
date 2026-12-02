@@ -112,6 +112,14 @@
       "source_date": "2026-11-02T12:00:00-07:00",
       "title": "Call of Duty: Warzone Season 1: Everything You Need to Know"
     },
+    "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement": {
+      "aliases": [],
+      "first_observed": "2026-12-02T11:16:30+00:00",
+      "kind": "news",
+      "precision": "datetime",
+      "source_date": "2026-12-01T12:00:00-07:00",
+      "title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded"
+    },
     "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": {
       "aliases": [],
       "first_observed": "2026-11-08T20:41:46+00:00",
@@ -141,6 +149,7 @@
     "checked_sources": [
       "https://www.callofduty.com/blog",
       "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
@@ -149,27 +158,27 @@
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "item_counts": {
-      "news": 14,
+      "news": 15,
       "patch": 28
     },
-    "last_success": "2026-12-01T12:22:25+00:00",
-    "observation_time": "2026-12-01T12:22:25+00:00",
+    "last_success": "2026-12-02T11:16:30+00:00",
+    "observation_time": "2026-12-02T11:16:30+00:00",
     "source_data_stale": false
   },
   "collection": {
     "index_counts": {
-      "https://www.callofduty.com/blog": 240,
-      "https://www.callofduty.com/blog/modernwarfare4": 41,
+      "https://www.callofduty.com/blog": 239,
+      "https://www.callofduty.com/blog/modernwarfare4": 42,
       "https://www.callofduty.com/blog/warzone": 289,
       "https://www.callofduty.com/patchnotes": 3
     },
     "last_catchup": "2026-11-30T10:31:52+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-01T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-01T00:00:00+00:00"
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00"
     }
   },
   "created_at": "2026-11-08T20:41:46+00:00",
@@ -463,6 +472,38 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#nov19",
       "summary": "War Chest - DMZ (New today). Open containers and safes during DMZ deployments to earn points and climb the Leaderboard. Earn 5 points for opening regular containers and 50 points for opening safes. Compete for rewards including Fulton Exfils, Tempered Armor Vests, UAVs, and more. Leaderboards last 3 hours and reset every 4 hours, giving players another opportunity to climb the ranks. Each reward can only be earned once, even after the leaderboard",
       "title": "Update detected — Call of Duty: Modern Warfare 4 Season 1 Patch Notes — November 19, 2026"
+    },
+    "39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4": {
+      "anchor": "",
+      "article_title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded",
+      "author": "Call of Duty Staff",
+      "baseline": false,
+      "categories": [
+        "news",
+        "news-announcements",
+        "season-1"
+      ],
+      "digest": null,
+      "event_date": "2026-12-01T12:00:00-07:00",
+      "first_observed": "2026-12-02T11:16:30+00:00",
+      "game": "Modern Warfare 4 & Warzone",
+      "guid": "urn:cod-rss:39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4",
+      "id": "39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg",
+      "image_type": "image/jpeg",
+      "kind": "news",
+      "page_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+      "precision": "datetime",
+      "product_categories": [
+        "Modern Warfare 4",
+        "Warzone"
+      ],
+      "revision": false,
+      "section_key": null,
+      "source_date": "2026-12-01T12:00:00-07:00",
+      "source_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+      "summary": "Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass featuring holiday-themed content you don’t want to miss.",
+      "title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded"
     },
     "3fb51f1cde4ff187f396d26ac45373f8757a45f9f595f9a2cf19ecb1aed4a895": {
       "anchor": "",
@@ -1406,8 +1447,9 @@
   },
   "feeds": {
     "news": {
-      "fingerprint": "285aa616a821bbc62aa32eb3bcc68ce837884ae9b9744d677226a3754d1a0ec6",
+      "fingerprint": "e2d51d52b0e97506e13742626d62c75e242445a0184eea373fe42c106d7765e4",
       "ids": [
+        "39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4",
         "8694b28d9a4d04f671cbc540694ddce2494fcb1d84a920a4c08f56d724027b7c",
         "cc15a57f29fe2c0ce352cc24b02c88c117a3be6c9cb73ca27454b97901f37e67",
         "9f3dd1dba697b2a0888c4b226892020a471e42b3d900fadb13586ba5eb07620a",
@@ -1423,7 +1465,7 @@
         "3fb51f1cde4ff187f396d26ac45373f8757a45f9f595f9a2cf19ecb1aed4a895",
         "00eb2368a4095ef51514f0f55ddedf13b84a40c993ec367cd8e170eb6315d314"
       ],
-      "last_build": "2026-11-24T20:23:34+00:00"
+      "last_build": "2026-12-02T11:16:30+00:00"
     },
     "patch": {
       "fingerprint": "ecd001f642de4fa2f0035e454a51f5e4362c84e0f09d980337dbae430c05937b",
@@ -1474,6 +1516,7 @@
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-progression/MW4-RFL-PROGRESSION-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-bc-bp-mtx/MW4-SEASON-1-BP-BC-BUNDLES-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-mp-dmz-announcement/MW4-SEASON-1-ANNOUNCEMENT-TOUT.jpg": "image/jpeg",
+    "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/launch/MW4-00-LAUNCH-PATCH-NOTES-TOUT-C.webp": "image/webp",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg": "image/jpeg",
@@ -1672,6 +1715,14 @@
         "patch": 28
       },
       "successful_source_checks": 9
+    },
+    {
+      "day": "2026-12-02",
+      "item_counts": {
+        "news": 15,
+        "patch": 28
+      },
+      "successful_source_checks": 10
     }
   ],
   "parser_version": 2,
