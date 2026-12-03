@@ -3,22 +3,22 @@
     "checked_sources": [
       "https://www.callofduty.com/blog",
       "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
-      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
       "https://www.callofduty.com/patchnotes/2026/09/call-of-duty-black-ops-7-season-06-patch-notes",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "item_counts": {
       "news": 15,
-      "patch": 28
+      "patch": 30
     },
-    "last_success": "2026-12-02T11:16:30+00:00",
-    "observation_time": "2026-12-02T11:16:30+00:00",
+    "last_success": "2026-12-03T13:36:06+00:00",
+    "observation_time": "2026-12-03T13:36:06+00:00",
     "source_data_stale": false
   },
   "feeds": {
@@ -29,15 +29,15 @@
       "name": "Modern Warfare 4 — Official Blog"
     },
     "patch": {
-      "count": 28,
-      "last_build": "2026-11-24T00:04:25+00:00",
-      "latest_source_date": "2026-11-23",
+      "count": 30,
+      "last_build": "2026-12-03T13:36:06+00:00",
+      "latest_source_date": "2026-12-02",
       "name": "MW4 & Warzone — Patch Updates"
     }
   },
-  "last_successful_collection": "2026-12-02T11:16:30+00:00",
+  "last_successful_collection": "2026-12-03T13:36:06+00:00",
   "note": "This deployed snapshot is not independent monitoring. Current failures appear in GitHub Actions.",
-  "observation_time": "2026-12-02T11:16:30+00:00",
+  "observation_time": "2026-12-03T13:36:06+00:00",
   "schema_version": 1,
   "source_data_stale": false
 }

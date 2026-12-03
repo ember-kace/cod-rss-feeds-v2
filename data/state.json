@@ -133,7 +133,7 @@
       "first_observed": "2026-11-08T20:41:46+00:00",
       "kind": "patch",
       "precision": "datetime",
-      "source_date": "2026-11-19T12:00:00-07:00",
+      "source_date": "2026-12-02T12:00:00-07:00",
       "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes"
     },
     "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": {
@@ -143,28 +143,36 @@
       "precision": "date",
       "source_date": "2026-11-19",
       "title": "Call of Duty: Warzone Season 1 Patch Notes"
+    },
+    "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": {
+      "aliases": [],
+      "first_observed": "2026-12-03T13:36:06+00:00",
+      "kind": "patch",
+      "precision": "date",
+      "source_date": "2026-12-02",
+      "title": "Call of Duty: Warzone Season 1 Reloaded"
     }
   },
   "checkpoint": {
     "checked_sources": [
       "https://www.callofduty.com/blog",
       "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
-      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
       "https://www.callofduty.com/patchnotes/2026/09/call-of-duty-black-ops-7-season-06-patch-notes",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "item_counts": {
       "news": 15,
-      "patch": 28
+      "patch": 30
     },
-    "last_success": "2026-12-02T11:16:30+00:00",
-    "observation_time": "2026-12-02T11:16:30+00:00",
+    "last_success": "2026-12-03T13:36:06+00:00",
+    "observation_time": "2026-12-03T13:36:06+00:00",
     "source_data_stale": false
   },
   "collection": {
@@ -177,8 +185,9 @@
     "last_catchup": "2026-11-30T10:31:52+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00"
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-03T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-03T00:00:00+00:00"
     }
   },
   "created_at": "2026-11-08T20:41:46+00:00",
@@ -294,6 +303,36 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes#oct23",
       "summary": "Fixed several stability and crash issues for a better experience across all modes. Fixed an issue where Military Camos and Apex Attachments could appear locked again after Prestiging a weapon. Fixed an issue where several camo unlock requirements were inaccurate. Fixed an issue where a DMZ Challenge incorrectly listed Longshot kills instead of Headshot kills. Fixed an issue where Killstreak indicators from a previous Multiplayer match could incor",
       "title": "Call of Duty: Modern Warfare 4 Launch Patch Notes — October 23, 2026"
+    },
+    "07351f3f764e6e090c295b001700b9d87ad4098a4c1ed886cb53ece2b1dae9dc": {
+      "anchor": "aug19",
+      "article_title": "Call of Duty: Warzone Season 1 Reloaded",
+      "author": "Raven Software",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "7f29b0a55cef63805ae065d32402e792b9ae7b530d5760be6da1cf77489fc375",
+      "event_date": "2026-12-03T13:36:06+00:00",
+      "first_observed": "2026-12-03T13:36:06+00:00",
+      "game": "Modern Warfare 4 & Warzone",
+      "guid": "urn:cod-rss:07351f3f764e6e090c295b001700b9d87ad4098a4c1ed886cb53ece2b1dae9dc",
+      "id": "07351f3f764e6e090c295b001700b9d87ad4098a4c1ed886cb53ece2b1dae9dc",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Warzone"
+      ],
+      "revision": false,
+      "section_key": "anchor:aug19",
+      "source_date": "2026-12-02",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes#aug19",
+      "summary": "Scheduled Ops Event Pass. Earn XP to progress and unlock free rewards including the JAK 12 Shotgun and the ZLR Talonhawk Melee Weapon. Purchase the Premium Track to unlock the Klaus Operator and additional earnable rewards. Ground Snow New Environmental Decor. Patches of melting snow can be found throughout the map, bringing a festive touch to Hajin. Snowballs New Thematic Lethals. A new limited-time Lethal Equipment item found in Snowball Cooler",
+      "title": "Call of Duty: Warzone Season 1 Reloaded — WEDNESDAY DECEMBER 2"
     },
     "07e4a47a6d6261bd08187903f35eba65f0e575ee151981f9176d21a64f928343": {
       "anchor": "nov7",
@@ -1414,6 +1453,36 @@
       "summary": "Get details on every launch Operator and each aspect of your Multiplayer Loadout, including intel on every weapon available in MP and DMZ, Field Upgrades, Tactical and Lethal Equipment, Killstreaks, and Perks. Find out when this content unlocks across the player journey and prepare for warfare without limits when Modern Warfare 4 launches on October 23.",
       "title": "Ready for Launch: All Modern Warfare 4 Operators, Weapons, Equipment, and Multiplayer Create-a-Class Features"
     },
+    "f904ea1e65bfbebc9f2aeebc9260f1c3c6bc4774bf99425e8e0ee3268f391534": {
+      "anchor": "dec2",
+      "article_title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes",
+      "author": "Infinity Ward",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "0e0cf2f9d105627b95574fcab1626cc5a6f351bf7e06c0f9633d9752c1fe24a3",
+      "event_date": "2026-12-03T13:36:06+00:00",
+      "first_observed": "2026-12-03T13:36:06+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:f904ea1e65bfbebc9f2aeebc9260f1c3c6bc4774bf99425e8e0ee3268f391534",
+      "id": "f904ea1e65bfbebc9f2aeebc9260f1c3c6bc4774bf99425e8e0ee3268f391534",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Modern Warfare 4"
+      ],
+      "revision": false,
+      "section_key": "anchor:dec2",
+      "source_date": "2026-12-02",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec2",
+      "summary": "Season 1 Reloaded (New). Counter Attack (New). Kill Block 24/7. Kill Block: 3v3 Gunfight (Blueprints). Hardcore Season 1 Reloaded (New). Ranked Preseason (CDL Moshpit) (New). 4v4. Hardpoint, Search and Destroy, Hijack. Limited map pool. Friendly fire enabled. Addressed several stability issues. Fixed several issues in the War on Christmas Event. Fixed an issue where the Tier 5 Premium Track M4 Weapon Blueprint in the War on Christmas Event was no",
+      "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes — December 2, 2026"
+    },
     "f9a8b69e7ad8cb2d9663b2e3fdf8e32811c9023ea7f7ee40fbe3d583fd2638c9": {
       "anchor": "nov12",
       "article_title": "Call of Duty: Warzone Season 1 Patch Notes",
@@ -1468,8 +1537,10 @@
       "last_build": "2026-12-02T11:16:30+00:00"
     },
     "patch": {
-      "fingerprint": "ecd001f642de4fa2f0035e454a51f5e4362c84e0f09d980337dbae430c05937b",
+      "fingerprint": "50de162977c9589c26d5f65d5bd9c8e887951fe7603e905b40f3451992e6e7dd",
       "ids": [
+        "f904ea1e65bfbebc9f2aeebc9260f1c3c6bc4774bf99425e8e0ee3268f391534",
+        "07351f3f764e6e090c295b001700b9d87ad4098a4c1ed886cb53ece2b1dae9dc",
         "462554b939aa8430d904de4cbf95f25f4a13bd9498b633871e6b69724bfec2bd",
         "308a62f1fd72247e1ef9174c3a1464383f2838b9f29585feb3acd7f682eca63b",
         "4d4890b8f7c83b2439c6d1af8a38ac5c15ec0575183ae5ec272d5b0567afaba7",
@@ -1499,7 +1570,7 @@
         "021b1e2443f5d9c80cd61104ce64a70bc4397c530a055f1f9d59999499a6b939",
         "004110105b90e68b91123f59a74fd380b0cf0115fcd5fd651cfd2c968393bb64"
       ],
-      "last_build": "2026-11-24T00:04:25+00:00"
+      "last_build": "2026-12-03T13:36:06+00:00"
     }
   },
   "image_types": {
@@ -1520,6 +1591,7 @@
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/launch/MW4-00-LAUNCH-PATCH-NOTES-TOUT-C.webp": "image/webp",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg": "image/jpeg",
+    "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1/WZ-Season-1-Patch-Notes.jpg": "image/jpeg"
   },
   "initialized": true,
@@ -1723,6 +1795,14 @@
         "patch": 28
       },
       "successful_source_checks": 10
+    },
+    {
+      "day": "2026-12-03",
+      "item_counts": {
+        "news": 15,
+        "patch": 30
+      },
+      "successful_source_checks": 10
     }
   ],
   "parser_version": 2,
@@ -1782,6 +1862,22 @@
       "parser_version": 2,
       "precision": "date",
       "source_date": "2026-10-30"
+    },
+    "350f81cc3a0b6e81232a6fc6647baadcd136c7dc480f63c67ca3bb287a8f45d6": {
+      "aliases": [],
+      "anchor": "dec2",
+      "digest": "0e0cf2f9d105627b95574fcab1626cc5a6f351bf7e06c0f9633d9752c1fe24a3",
+      "digest_aliases": {},
+      "digests": [
+        "0e0cf2f9d105627b95574fcab1626cc5a6f351bf7e06c0f9633d9752c1fe24a3"
+      ],
+      "first_observed": "2026-12-03T13:36:06+00:00",
+      "key": "anchor:dec2",
+      "label": "December 2, 2026",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "parser_version": 2,
+      "precision": "date",
+      "source_date": "2026-12-02"
     },
     "3749d2d651e7645967a6008762951f9dbb5303bc20a11c81d7d5f5362e6d73eb": {
       "aliases": [],
@@ -2141,6 +2237,22 @@
       "parser_version": 2,
       "precision": "date",
       "source_date": "2026-11-05"
+    },
+    "ec99bbb99e76a4932620ea76f92760bb20b70eceb489d5e4af4790e78bea2414": {
+      "aliases": [],
+      "anchor": "aug19",
+      "digest": "7f29b0a55cef63805ae065d32402e792b9ae7b530d5760be6da1cf77489fc375",
+      "digest_aliases": {},
+      "digests": [
+        "7f29b0a55cef63805ae065d32402e792b9ae7b530d5760be6da1cf77489fc375"
+      ],
+      "first_observed": "2026-12-03T13:36:06+00:00",
+      "key": "anchor:aug19",
+      "label": "WEDNESDAY DECEMBER 2",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "parser_version": 2,
+      "precision": "date",
+      "source_date": "2026-12-02"
     },
     "ecb354c804c52f6608d002cd8e1f51009f0217f62e47e9a89a2f80bf9b053f8e": {
       "aliases": [],
