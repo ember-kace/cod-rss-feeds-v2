@@ -5,10 +5,49 @@
     <description>Dated update sections from current official Modern Warfare 4 and Warzone patch notes, with substantive revision tracking. Independently maintained RSS feeds of official Call of Duty content. Activision does not operate or endorse this hosting project.</description>
     <language>en-us</language>
     <atom:link href="https://ember-kace.github.io/cod-rss-feeds-v2/feeds/patch-updates.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 13:36:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:47:27 GMT</lastBuildDate>
     <ttl>15</ttl>
     <generator>Call of Duty Feed Desk</generator>
     <copyright>Original articles and artwork © Activision Publishing, Inc. Feed conversion independently operated.</copyright>
+    <item>
+      <title>Warzone patch update — December 7, 2026</title>
+      <link>https://ember-kace.github.io/cod-rss-feeds-v2/updates/b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c.html</link>
+      <guid isPermaLink="false">urn:cod-rss:b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c</guid>
+      <pubDate>Fri, 11 Dec 2026 01:47:27 GMT</pubDate>
+      <dc:creator>Raven Software</dc:creator>
+      <description><![CDATA[<p>Adjusted audio occlusion settings to improve audio consistency across maps. Slightly increased friendly and enemy movement audio, including footsteps, ascenders, and parachutes. Slightly decreased your own movement audio to make friendly and enemy audio easier to distinguish. Fixed an issue where trying to drag a downed enemy as they were…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg" alt="Warzone patch update — December 7, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes#dec7">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Adjusted audio occlusion settings to improve audio consistency across maps. Slightly increased friendly and enemy movement audio, including footsteps, ascenders, and parachutes. Slightly decreased your own movement audio to make friendly and enemy audio easier to distinguish. Fixed an issue where trying to drag a downed enemy as they were…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg" alt="Warzone patch update — December 7, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes#dec7">Read the official update</a></p>]]></content:encoded>
+      <category>Warzone</category>
+      <category>Patch updates</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+    </item>
+    <item>
+      <title>MW4 patch update — December 3, 2026</title>
+      <link>https://ember-kace.github.io/cod-rss-feeds-v2/updates/81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d.html</link>
+      <guid isPermaLink="false">urn:cod-rss:81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d</guid>
+      <pubDate>Fri, 11 Dec 2026 01:47:27 GMT</pubDate>
+      <dc:creator>Infinity Ward</dc:creator>
+      <description><![CDATA[<p>Fixed an issue where duplicate reward entries could appear in Battle Pass Tiers 2 and 7. Fixed an issue where Gunfight could assign base weapons instead of the intended Weapon Blueprint variants when using Blueprint Loadouts. Fixed an issue where JAK 12 barrel attachments displayed incorrect pros, cons, and weapon stat values. Fixed an issue…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" alt="MW4 patch update — December 3, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Fixed an issue where duplicate reward entries could appear in Battle Pass Tiers 2 and 7. Fixed an issue where Gunfight could assign base weapons instead of the intended Weapon Blueprint variants when using Blueprint Loadouts. Fixed an issue where JAK 12 barrel attachments displayed incorrect pros, cons, and weapon stat values. Fixed an issue…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" alt="MW4 patch update — December 3, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes">Read the official update</a></p>]]></content:encoded>
+      <category>Modern Warfare 4</category>
+      <category>Patch updates</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg"/>
+    </item>
+    <item>
+      <title>MW4 patch update — December 7, 2026</title>
+      <link>https://ember-kace.github.io/cod-rss-feeds-v2/updates/5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553.html</link>
+      <guid isPermaLink="false">urn:cod-rss:5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553</guid>
+      <pubDate>Fri, 11 Dec 2026 01:47:27 GMT</pubDate>
+      <dc:creator>Infinity Ward</dc:creator>
+      <description><![CDATA[<p>Christmas Truce - DMZ (New). Exfil with an enemy squad on the same chopper in DMZ PvP while both carrying a Lieutenant Dog Tag case, both squads receive the Printed Weapon Camo. Christmas Truce is in effect for the remainder of Season 1 Reloaded. Fixed an issue where Shared Camo Challenges could fail to display the associated Weapon name. Fixed…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" alt="MW4 patch update — December 7, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec7">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Christmas Truce - DMZ (New). Exfil with an enemy squad on the same chopper in DMZ PvP while both carrying a Lieutenant Dog Tag case, both squads receive the Printed Weapon Camo. Christmas Truce is in effect for the remainder of Season 1 Reloaded. Fixed an issue where Shared Camo Challenges could fail to display the associated Weapon name. Fixed…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" alt="MW4 patch update — December 7, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec7">Read the official update</a></p>]]></content:encoded>
+      <category>Modern Warfare 4</category>
+      <category>Patch updates</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg"/>
+    </item>
     <item>
       <title>MW4 patch update — December 2, 2026</title>
       <link>https://ember-kace.github.io/cod-rss-feeds-v2/updates/f904ea1e65bfbebc9f2aeebc9260f1c3c6bc4774bf99425e8e0ee3268f391534.html</link>

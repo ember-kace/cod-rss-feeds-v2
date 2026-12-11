@@ -5,10 +5,24 @@
     <description>Official Call of Duty articles tagged Modern Warfare 4, including shared MW4/Warzone announcements. Independently maintained RSS feeds of official Call of Duty content. Activision does not operate or endorse this hosting project.</description>
     <language>en-us</language>
     <atom:link href="https://ember-kace.github.io/cod-rss-feeds-v2/feeds/modern-warfare-4.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 11:16:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:47:27 GMT</lastBuildDate>
     <ttl>15</ttl>
     <generator>Call of Duty Feed Desk</generator>
     <copyright>Original articles and artwork © Activision Publishing, Inc. Feed conversion independently operated.</copyright>
+    <item>
+      <title>Thank You for Showing Up for Veterans in 2026</title>
+      <link>https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you</link>
+      <guid isPermaLink="false">urn:cod-rss:cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b</guid>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 GMT</pubDate>
+      <dc:creator>Call of Duty Staff</dc:creator>
+      <description><![CDATA[<p>As 2026 comes to a close, we’re reflecting on a year made possible by the incredible Call of Duty Endowment community of veterans, players, partners and supporters.</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg" alt="Thank You for Showing Up for Veterans in 2026" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>As 2026 comes to a close, we’re reflecting on a year made possible by the incredible Call of Duty Endowment community of veterans, players, partners and supporters.</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg" alt="Thank You for Showing Up for Veterans in 2026" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you">Read the official update</a></p>]]></content:encoded>
+      <category>Modern Warfare 4</category>
+      <category>Warzone</category>
+      <category>code</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg"/>
+    </item>
     <item>
       <title>Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded</title>
       <link>https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement</link>

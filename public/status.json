@@ -2,7 +2,12 @@
   "collection": {
     "checked_sources": [
       "https://www.callofduty.com/blog",
-      "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
+      "https://www.callofduty.com/blog/2026/11/call-of-duty-cod-intel-ricochet-anti-cheat-reddit-ama",
+      "https://www.callofduty.com/blog/2026/11/call-of-duty-cod-intel-veterans-day",
+      "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-cod-intel-billboard",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
@@ -12,32 +17,32 @@
       "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-03",
+    "day": "2026-12-11",
     "item_counts": {
-      "news": 15,
-      "patch": 30
+      "news": 16,
+      "patch": 33
     },
-    "last_success": "2026-12-03T13:36:06+00:00",
-    "observation_time": "2026-12-03T13:36:06+00:00",
+    "last_success": "2026-12-11T01:47:27+00:00",
+    "observation_time": "2026-12-11T01:47:27+00:00",
     "source_data_stale": false
   },
   "feeds": {
     "news": {
-      "count": 15,
-      "last_build": "2026-12-02T11:16:30+00:00",
-      "latest_source_date": "2026-12-01T12:00:00-07:00",
+      "count": 16,
+      "last_build": "2026-12-11T01:47:27+00:00",
+      "latest_source_date": "2026-12-09T12:00:00-07:00",
       "name": "Modern Warfare 4 — Official Blog"
     },
     "patch": {
-      "count": 30,
-      "last_build": "2026-12-03T13:36:06+00:00",
-      "latest_source_date": "2026-12-02",
+      "count": 33,
+      "last_build": "2026-12-11T01:47:27+00:00",
+      "latest_source_date": "2026-12-07",
       "name": "MW4 & Warzone — Patch Updates"
     }
   },
-  "last_successful_collection": "2026-12-03T13:36:06+00:00",
+  "last_successful_collection": "2026-12-11T01:47:27+00:00",
   "note": "This deployed snapshot is not independent monitoring. Current failures appear in GitHub Actions.",
-  "observation_time": "2026-12-03T13:36:06+00:00",
+  "observation_time": "2026-12-11T01:47:27+00:00",
   "schema_version": 1,
   "source_data_stale": false
 }

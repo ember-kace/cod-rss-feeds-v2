@@ -112,6 +112,14 @@
       "source_date": "2026-11-02T12:00:00-07:00",
       "title": "Call of Duty: Warzone Season 1: Everything You Need to Know"
     },
+    "https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you": {
+      "aliases": [],
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "kind": "news",
+      "precision": "datetime",
+      "source_date": "2026-12-09T12:00:00-07:00",
+      "title": "Thank You for Showing Up for Veterans in 2026"
+    },
     "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement": {
       "aliases": [],
       "first_observed": "2026-12-02T11:16:30+00:00",
@@ -156,7 +164,12 @@
   "checkpoint": {
     "checked_sources": [
       "https://www.callofduty.com/blog",
-      "https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary",
+      "https://www.callofduty.com/blog/2026/11/call-of-duty-cod-intel-ricochet-anti-cheat-reddit-ama",
+      "https://www.callofduty.com/blog/2026/11/call-of-duty-cod-intel-veterans-day",
+      "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-cod-intel-billboard",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
@@ -166,28 +179,28 @@
       "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-03",
+    "day": "2026-12-11",
     "item_counts": {
-      "news": 15,
-      "patch": 30
+      "news": 16,
+      "patch": 33
     },
-    "last_success": "2026-12-03T13:36:06+00:00",
-    "observation_time": "2026-12-03T13:36:06+00:00",
+    "last_success": "2026-12-11T01:47:27+00:00",
+    "observation_time": "2026-12-11T01:47:27+00:00",
     "source_data_stale": false
   },
   "collection": {
     "index_counts": {
-      "https://www.callofduty.com/blog": 239,
+      "https://www.callofduty.com/blog": 240,
       "https://www.callofduty.com/blog/modernwarfare4": 42,
       "https://www.callofduty.com/blog/warzone": 289,
       "https://www.callofduty.com/patchnotes": 3
     },
-    "last_catchup": "2026-11-30T10:31:52+00:00",
+    "last_catchup": "2026-12-11T01:47:27+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-03T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-11T00:00:00+00:00",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-03T00:00:00+00:00"
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-11T00:00:00+00:00"
     }
   },
   "created_at": "2026-11-08T20:41:46+00:00",
@@ -716,6 +729,36 @@
       "summary": "Infected (NEW). Halloween Party Mode. Fixed various issues that could cause servers to crash during gameplay. Fixed an issue on PC where Platinum Camo progress for Marksman Rifles was not displaying correctly. Fixed an issue where Calling Card Challenges in the Multiplayer Lobby displayed the reward name instead of the challenge name. Fixed an issue where players could encounter a black screen after switching teams using auto-assign while waiting",
       "title": "Call of Duty: Modern Warfare 4 Launch Patch Notes — October 30, 2026"
     },
+    "5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553": {
+      "anchor": "dec7",
+      "article_title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes",
+      "author": "Infinity Ward",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "3cb9596c883ee898d31fc2ed22356aba9b83de4fc842d6ab78c70251173dac35",
+      "event_date": "2026-12-11T01:47:27+00:00",
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553",
+      "id": "5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Modern Warfare 4"
+      ],
+      "revision": false,
+      "section_key": "anchor:dec7",
+      "source_date": "2026-12-07",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec7",
+      "summary": "Christmas Truce - DMZ (New). Exfil with an enemy squad on the same chopper in DMZ PvP while both carrying a Lieutenant Dog Tag case, both squads receive the Printed Weapon Camo. Christmas Truce is in effect for the remainder of Season 1 Reloaded. Fixed an issue where Shared Camo Challenges could fail to display the associated Weapon name. Fixed an issue where the Containment Breach Weapon Sticker appeared stretched in previews. Fixed a visual iss",
+      "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes — December 7, 2026"
+    },
     "6181d78aa4d262928f68580f97d0f8e91cd4eff2c74d03ed6864395c87214c58": {
       "anchor": "",
       "article_title": "The Call of Duty Endowment (C.O.D.E.) Presents the Forged in Valor Series, A Look into the Making of the Valor Pack",
@@ -886,6 +929,36 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes#oct25",
       "summary": "Fixed an issue on XBOX and PC where players using the full Korean language setting could not launch Black Ops 7 from MW4. Fixed an issue where weapon stats were not displayed for locked Attachments in Gunsmith. Updated the Prestige reset process to ensure Loadouts are properly cleared when Prestiging. Fixed a visual issue in the Optic Rail Placement menu. Fixed an issue where the Resource Management Trait description would scroll too fast to read",
       "title": "Call of Duty: Modern Warfare 4 Launch Patch Notes — October 25, 2026"
+    },
+    "81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d": {
+      "anchor": null,
+      "article_title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes",
+      "author": "Infinity Ward",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "5790c70b6a22fc70a68058691a02586ffd81bcf50057075fdbb1e4cf9bf35672",
+      "event_date": "2026-12-11T01:47:27+00:00",
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d",
+      "id": "81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Modern Warfare 4"
+      ],
+      "revision": false,
+      "section_key": "date:2026-12-03:label:december-3-2026",
+      "source_date": "2026-12-03",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "summary": "Fixed an issue where duplicate reward entries could appear in Battle Pass Tiers 2 and 7. Fixed an issue where Gunfight could assign base weapons instead of the intended Weapon Blueprint variants when using Blueprint Loadouts. Fixed an issue where JAK 12 barrel attachments displayed incorrect pros, cons, and weapon stat values. Fixed an issue where players could be unable to use Equipment near Domination flags and bomb sites. Closed an exploit whe",
+      "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes — December 3, 2026"
     },
     "8694b28d9a4d04f671cbc540694ddce2494fcb1d84a920a4c08f56d724027b7c": {
       "anchor": "",
@@ -1155,6 +1228,36 @@
       "summary": "All ballistic weapons have had a 3.91x hitscan increase at all ranges. This change pushes the true hitscan range of all bullet weapons significantly further than they were at launch, on average to about 35 meters, making short-range gunfights more responsive. Increases true hitscan distance 288% from launch. We're also introducing a new long-range bullet simulation technique that reduces the time it takes ballistic bullets to connect by 34 millis",
       "title": "Call of Duty: Warzone Season 1 Patch Notes — WEDNESDAY NOVEMBER 11"
     },
+    "b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c": {
+      "anchor": "dec7",
+      "article_title": "Call of Duty: Warzone Season 1 Reloaded",
+      "author": "Raven Software",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "c0dd489979da50d32c6af2bfc4a1c878256c986a0571b2f46da724f4e6f12121",
+      "event_date": "2026-12-11T01:47:27+00:00",
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "game": "Modern Warfare 4 & Warzone",
+      "guid": "urn:cod-rss:b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c",
+      "id": "b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Warzone"
+      ],
+      "revision": false,
+      "section_key": "anchor:dec7",
+      "source_date": "2026-12-07",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes#dec7",
+      "summary": "Adjusted audio occlusion settings to improve audio consistency across maps. Slightly increased friendly and enemy movement audio, including footsteps, ascenders, and parachutes. Slightly decreased your own movement audio to make friendly and enemy audio easier to distinguish. Fixed an issue where trying to drag a downed enemy as they were eliminated could leave players unable to use Armor Plates until they respawned. Fixed an issue where Buy Stat",
+      "title": "Call of Duty: Warzone Season 1 Reloaded — MONDAY DECEMBER 7"
+    },
     "b9f4c808882bb3b3672043ade40a1d8a2b31166cb0c22d129eaad09b9ba6a8c1": {
       "anchor": "",
       "article_title": "Call of Duty: Modern Warfare 4 is Live Worldwide — Play Now!",
@@ -1395,6 +1498,38 @@
       "summary": "David Andrews, Senior Director of Game Security at Activision and head of RICOCHET Anti-Cheat, joined r/CallofDuty to answer questions from players about enforcement, cheat sellers, Ranked Play, and more.",
       "title": "RICOCHET’s Head of Anti-Cheat Discussed War on Cheating in Recent Reddit AMA"
     },
+    "cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b": {
+      "anchor": "",
+      "article_title": "Thank You for Showing Up for Veterans in 2026",
+      "author": "Call of Duty Staff",
+      "baseline": false,
+      "categories": [
+        "news",
+        "news-announcements"
+      ],
+      "digest": null,
+      "event_date": "2026-12-09T12:00:00-07:00",
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "game": "Modern Warfare 4 & Warzone",
+      "guid": "urn:cod-rss:cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b",
+      "id": "cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg",
+      "image_type": "image/jpeg",
+      "kind": "news",
+      "page_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you",
+      "precision": "datetime",
+      "product_categories": [
+        "Modern Warfare 4",
+        "Warzone",
+        "code"
+      ],
+      "revision": false,
+      "section_key": null,
+      "source_date": "2026-12-09T12:00:00-07:00",
+      "source_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you",
+      "summary": "As 2026 comes to a close, we’re reflecting on a year made possible by the incredible Call of Duty Endowment community of veterans, players, partners and supporters.",
+      "title": "Thank You for Showing Up for Veterans in 2026"
+    },
     "dbce6d67e1a3271490da0eff447a403d4f0b17229eef383d020611874ca1911e": {
       "anchor": "nov5",
       "article_title": "Call of Duty: Warzone Season 1 Patch Notes",
@@ -1516,8 +1651,9 @@
   },
   "feeds": {
     "news": {
-      "fingerprint": "e2d51d52b0e97506e13742626d62c75e242445a0184eea373fe42c106d7765e4",
+      "fingerprint": "b3c8ce5cac0ce83096599cb950acc35199aec956107ab8877b43d71f8988f149",
       "ids": [
+        "cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b",
         "39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4",
         "8694b28d9a4d04f671cbc540694ddce2494fcb1d84a920a4c08f56d724027b7c",
         "cc15a57f29fe2c0ce352cc24b02c88c117a3be6c9cb73ca27454b97901f37e67",
@@ -1534,11 +1670,14 @@
         "3fb51f1cde4ff187f396d26ac45373f8757a45f9f595f9a2cf19ecb1aed4a895",
         "00eb2368a4095ef51514f0f55ddedf13b84a40c993ec367cd8e170eb6315d314"
       ],
-      "last_build": "2026-12-02T11:16:30+00:00"
+      "last_build": "2026-12-11T01:47:27+00:00"
     },
     "patch": {
-      "fingerprint": "50de162977c9589c26d5f65d5bd9c8e887951fe7603e905b40f3451992e6e7dd",
+      "fingerprint": "f24cf34a8581ae709c1b37e4711bd9479dce3a1aa0f0ac694c5532f41cf12c71",
       "ids": [
+        "b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c",
+        "81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d",
+        "5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553",
         "f904ea1e65bfbebc9f2aeebc9260f1c3c6bc4774bf99425e8e0ee3268f391534",
         "07351f3f764e6e090c295b001700b9d87ad4098a4c1ed886cb53ece2b1dae9dc",
         "462554b939aa8430d904de4cbf95f25f4a13bd9498b633871e6b69724bfec2bd",
@@ -1570,7 +1709,7 @@
         "021b1e2443f5d9c80cd61104ce64a70bc4397c530a055f1f9d59999499a6b939",
         "004110105b90e68b91123f59a74fd380b0cf0115fcd5fd651cfd2c968393bb64"
       ],
-      "last_build": "2026-12-03T13:36:06+00:00"
+      "last_build": "2026-12-11T01:47:27+00:00"
     }
   },
   "image_types": {
@@ -1579,6 +1718,7 @@
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-003-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-EP-004.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/MW4-CODE-FORGED-IN-VALOR-TOUT.jpg": "image/jpeg",
+    "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/veterans-day-2026/CODE-VETERANS-DAY-26-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/MW4-LAUNCH-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/campaign-live/MW4-CAMPAIGNLIVE-TOUT.jpg": "image/jpeg",
@@ -1803,6 +1943,14 @@
         "patch": 30
       },
       "successful_source_checks": 10
+    },
+    {
+      "day": "2026-12-11",
+      "item_counts": {
+        "news": 16,
+        "patch": 33
+      },
+      "successful_source_checks": 15
     }
   ],
   "parser_version": 2,
@@ -1864,8 +2012,10 @@
       "source_date": "2026-10-30"
     },
     "350f81cc3a0b6e81232a6fc6647baadcd136c7dc480f63c67ca3bb287a8f45d6": {
-      "aliases": [],
-      "anchor": "dec2",
+      "aliases": [
+        "date:2026-12-02:label:december-2-2026"
+      ],
+      "anchor": null,
       "digest": "0e0cf2f9d105627b95574fcab1626cc5a6f351bf7e06c0f9633d9752c1fe24a3",
       "digest_aliases": {},
       "digests": [
@@ -1910,6 +2060,22 @@
       "parser_version": 2,
       "precision": "date",
       "source_date": "2026-11-12"
+    },
+    "451db22e13f7a1427e51d7dd4aee891f528f08a4d3060814d70228a4957d51aa": {
+      "aliases": [],
+      "anchor": null,
+      "digest": "5790c70b6a22fc70a68058691a02586ffd81bcf50057075fdbb1e4cf9bf35672",
+      "digest_aliases": {},
+      "digests": [
+        "5790c70b6a22fc70a68058691a02586ffd81bcf50057075fdbb1e4cf9bf35672"
+      ],
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "key": "date:2026-12-03:label:december-3-2026",
+      "label": "December 3, 2026",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "parser_version": 2,
+      "precision": "date",
+      "source_date": "2026-12-03"
     },
     "45722a90609755e10adf0f2c5ff560451c5ad77332859edfce0436fce1ff937b": {
       "aliases": [],
@@ -2111,6 +2277,22 @@
       "precision": "date",
       "source_date": "2026-11-11"
     },
+    "baca281c9ec78f45635120110898a7c5bcb77eb466f5fc31ee367ffe6d56b2c8": {
+      "aliases": [],
+      "anchor": "dec7",
+      "digest": "c0dd489979da50d32c6af2bfc4a1c878256c986a0571b2f46da724f4e6f12121",
+      "digest_aliases": {},
+      "digests": [
+        "c0dd489979da50d32c6af2bfc4a1c878256c986a0571b2f46da724f4e6f12121"
+      ],
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "key": "anchor:dec7",
+      "label": "MONDAY DECEMBER 7",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "parser_version": 2,
+      "precision": "date",
+      "source_date": "2026-12-07"
+    },
     "c00a4fe98ea2bdd74fa47a16195681d147ace27dec1d8438a0518677f4615532": {
       "aliases": [],
       "anchor": "nov13",
@@ -2200,6 +2382,22 @@
       "precision": "date",
       "source_date": "2026-11-10"
     },
+    "cbba57d65799a8e6aaf0374ce9c0b3d483e216d385eddedcbfe9f57f63f12a85": {
+      "aliases": [],
+      "anchor": "dec7",
+      "digest": "3cb9596c883ee898d31fc2ed22356aba9b83de4fc842d6ab78c70251173dac35",
+      "digest_aliases": {},
+      "digests": [
+        "3cb9596c883ee898d31fc2ed22356aba9b83de4fc842d6ab78c70251173dac35"
+      ],
+      "first_observed": "2026-12-11T01:47:27+00:00",
+      "key": "anchor:dec7",
+      "label": "December 7, 2026",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "parser_version": 2,
+      "precision": "date",
+      "source_date": "2026-12-07"
+    },
     "e27e1c713dbdf95be990e74e830087a90b88540d366c9751c33eeb4ce6e1938b": {
       "aliases": [
         "anchor:nov19"
@@ -2239,8 +2437,10 @@
       "source_date": "2026-11-05"
     },
     "ec99bbb99e76a4932620ea76f92760bb20b70eceb489d5e4af4790e78bea2414": {
-      "aliases": [],
-      "anchor": "aug19",
+      "aliases": [
+        "anchor:dec2"
+      ],
+      "anchor": "dec2",
       "digest": "7f29b0a55cef63805ae065d32402e792b9ae7b530d5760be6da1cf77489fc375",
       "digest_aliases": {},
       "digests": [
