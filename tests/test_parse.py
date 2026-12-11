@@ -33,8 +33,42 @@ PATCH_BODY = '''<h2><a id="nov7"></a>November 7, 2026</h2>
 <h2><a id="addnov5"></a>November 5th, 2026</h2><p>Additional changes to maps and progression have been released.</p>
 <h2><a id="nov5"></a>November 5, 2026</h2><p>Season launch adjustments to equipment and weapon balance are available.</p>'''
 
+DECEMBER_2_BODY = '''<h2><span class="line-fade"><a id="dec2"></a>December 2, 2026</span></h2>
+<p>Resolved a stability issue during multiplayer matches on December 2.</p>'''
+DECEMBER_3_BODY = '''<h2><span class="line-fade"><a id="dec2"></a>December 3, 2026</span></h2>
+<p>Corrected weapon damage and progression issues in the December 3 update.</p>'''
+DECEMBER_NAV = '''<nav class="side-nav"><a href="#dec3">December 3</a>
+<a href="#dec2">December 2</a></nav>'''
+
 
 class ParserTests(unittest.TestCase):
+    def test_reused_anchor_on_different_dates_uses_unambiguous_date_keys(self):
+        baseline = parse_article(article(DECEMBER_2_BODY + PATCH_BODY), PATCH_URL)["sections"]
+        malformed = DECEMBER_NAV + DECEMBER_3_BODY + DECEMBER_2_BODY + PATCH_BODY
+        sections = parse_article(article(malformed), PATCH_URL)["sections"]
+        self.assertEqual([section["key"] for section in sections[:2]], [
+            "date:2026-12-03:label:december-3-2026",
+            "date:2026-12-02:label:december-2-2026",
+        ])
+        self.assertEqual([section["anchor"] for section in sections[:2]], [None, None])
+        self.assertIn("Corrected weapon damage", sections[0]["semantic"])
+        self.assertNotIn("Resolved a stability issue", sections[0]["semantic"])
+        self.assertEqual(sections[1]["digest"], baseline[0]["digest"])
+        self.assertEqual(sections[2:], baseline[1:])
+
+    def test_reused_anchor_fallback_does_not_depend_on_heading_order(self):
+        first = parse_article(article(DECEMBER_NAV + DECEMBER_3_BODY + DECEMBER_2_BODY), PATCH_URL)["sections"]
+        reversed_order = parse_article(article(DECEMBER_NAV + DECEMBER_2_BODY + DECEMBER_3_BODY), PATCH_URL)["sections"]
+        by_date = lambda sections: {section["source_date"]: section for section in sections}
+        self.assertEqual(by_date(first), by_date(reversed_order))
+
+    def test_reused_anchor_on_same_date_remains_ambiguous(self):
+        evening = DECEMBER_3_BODY.replace("December 3, 2026", "December 2, 2026 - Evening hotfix")
+        for body in (evening + DECEMBER_2_BODY, DECEMBER_3_BODY + evening + DECEMBER_2_BODY):
+            with self.subTest(body=body):
+                with self.assertRaisesRegex(SourceParseError, "Ambiguous duplicate update identities"):
+                    parse_article(article(DECEMBER_NAV + body), PATCH_URL)
+
     def test_product_categories_keep_card_order_and_empty_publisher_badges(self):
         html = '''<nav><ul class="game-list"><li class="game-tile warzone">WZ</li></ul></nav>
         <div class="card-inner"><h2 class="title"><a href="/blog/2026/11/mw4-news">MW4 news</a></h2>

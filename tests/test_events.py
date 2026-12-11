@@ -27,6 +27,39 @@ def news(day="2026-11-08", suffix="one"):
 
 
 class EventTests(unittest.TestCase):
+    def test_reused_publisher_anchor_and_later_repair_preserve_notification_identities(self):
+        from codrss.parse import parse_article
+        from test_parse import DECEMBER_2_BODY, DECEMBER_3_BODY, DECEMBER_NAV, PATCH_URL, article
+
+        baseline_article = parse_article(article(DECEMBER_2_BODY), PATCH_URL)
+        baseline = update_state(new_state(), [baseline_article], "2026-12-02T18:00:00+00:00", CONFIG, initialize=True)
+        original_id = baseline["feeds"]["patch"]["ids"][0]
+        original_event = baseline["events"][original_id]
+        malformed = DECEMBER_NAV + DECEMBER_3_BODY + DECEMBER_2_BODY
+        parsed = parse_article(article(malformed), PATCH_URL)
+        after = update_state(baseline, [parsed], "2026-12-03T18:00:00+00:00", CONFIG)
+        self.assertEqual(after["events"][original_id], original_event)
+        self.assertEqual(len(after["events"]), 2)
+        self.assertEqual(len(after["sections"]), 2)
+        new_id = next(identity for identity in after["events"] if identity != original_id)
+        self.assertEqual(after["events"][new_id]["source_date"], "2026-12-03")
+        self.assertFalse(after["events"][new_id]["revision"])
+        self.assertEqual(after["events"][new_id]["source_url"], PATCH_URL)
+        repeated = update_state(after, [parsed], "2026-12-03T18:15:00+00:00", CONFIG)
+        self.assertEqual(after, repeated)
+
+        repaired = parse_article(article(DECEMBER_NAV + DECEMBER_3_BODY.replace('id="dec2"', 'id="dec3"') + DECEMBER_2_BODY), PATCH_URL)
+        restored = update_state(repeated, [repaired], "2026-12-03T18:30:00+00:00", CONFIG)
+        self.assertEqual(after["events"], restored["events"])
+        self.assertEqual(after["feeds"], restored["feeds"])
+        self.assertEqual(len(restored["sections"]), 2)
+        older = next(section for section in restored["sections"].values() if section["source_date"] == "2026-12-02")
+        newer = next(section for section in restored["sections"].values() if section["source_date"] == "2026-12-03")
+        self.assertEqual(older["key"], "anchor:dec2")
+        self.assertIn("date:2026-12-02:label:december-2-2026", older["aliases"])
+        self.assertEqual(newer["key"], "date:2026-12-03:label:december-3-2026")
+        self.assertIn("anchor:dec3", newer["aliases"])
+
     def test_patch_presentation_repair_preserves_all_notification_identities(self):
         document = patch()
         before = update_state(new_state(), [news(), document], NOW, CONFIG, initialize=True)

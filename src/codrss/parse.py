@@ -278,8 +278,20 @@ def _sections(body, main, source_date, url):
             value, precision = parse_date(f"{match[1]} {match[2]}", year)
             if value:
                 markers.append((index, nav_labels[anchor], value, precision, anchor))
+    # A publisher can copy an older heading without changing its HTML id. A
+    # repeated anchor cannot identify either update or link to both reliably.
+    # Use the existing date/label identity only when every occurrence has a
+    # different verified date; same-day collisions remain ambiguous and fail.
+    anchor_dates = {}
+    for _, _, value, _, anchor in markers:
+        if anchor:
+            anchor_dates.setdefault(anchor, []).append(value)
+    reused_anchors = {anchor for anchor, dates in anchor_dates.items()
+                      if len(dates) > 1 and len(set(dates)) == len(dates)}
     sections = []
     for pos, (start, label, value, precision, anchor) in enumerate(markers):
+        if anchor in reused_anchors:
+            anchor = None
         end = markers[pos + 1][0] if pos + 1 < len(markers) else len(blocks)
         content_blocks = blocks[start:end]
         legacy_semantic = "\n".join(text for _, text in content_blocks)
