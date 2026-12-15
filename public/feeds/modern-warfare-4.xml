@@ -5,10 +5,23 @@
     <description>Official Call of Duty articles tagged Modern Warfare 4, including shared MW4/Warzone announcements. Independently maintained RSS feeds of official Call of Duty content. Activision does not operate or endorse this hosting project.</description>
     <language>en-us</language>
     <atom:link href="https://ember-kace.github.io/cod-rss-feeds-v2/feeds/modern-warfare-4.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:47:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:46:50 GMT</lastBuildDate>
     <ttl>15</ttl>
     <generator>Call of Duty Feed Desk</generator>
     <copyright>Original articles and artwork © Activision Publishing, Inc. Feed conversion independently operated.</copyright>
+    <item>
+      <title>Taking Call of Duty Storytelling into Bold New Territory</title>
+      <link>https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling</link>
+      <guid isPermaLink="false">urn:cod-rss:6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689</guid>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 GMT</pubDate>
+      <dc:creator>The COD Intel Team</dc:creator>
+      <description><![CDATA[<p>Modern Warfare 4 redraws the line on how modern media portrays the North Korean regime.</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg" alt="Taking Call of Duty Storytelling into Bold New Territory" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Modern Warfare 4 redraws the line on how modern media portrays the North Korean regime.</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg" alt="Taking Call of Duty Storytelling into Bold New Territory" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling">Read the official update</a></p>]]></content:encoded>
+      <category>cod-intel</category>
+      <category>Modern Warfare 4</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg"/>
+    </item>
     <item>
       <title>Thank You for Showing Up for Veterans in 2026</title>
       <link>https://www.callofduty.com/blog/2026/12/call-of-duty-endowment-modern-warfare-4-warzone-2026-thank-you</link>

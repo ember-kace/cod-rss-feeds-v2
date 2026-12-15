@@ -120,6 +120,14 @@
       "source_date": "2026-12-09T12:00:00-07:00",
       "title": "Thank You for Showing Up for Veterans in 2026"
     },
+    "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling": {
+      "aliases": [],
+      "first_observed": "2026-12-15T07:46:50+00:00",
+      "kind": "news",
+      "precision": "datetime",
+      "source_date": "2026-12-14T12:00:00-07:00",
+      "title": "Taking Call of Duty Storytelling into Bold New Territory"
+    },
     "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement": {
       "aliases": [],
       "first_observed": "2026-12-02T11:16:30+00:00",
@@ -141,7 +149,7 @@
       "first_observed": "2026-11-08T20:41:46+00:00",
       "kind": "patch",
       "precision": "datetime",
-      "source_date": "2026-12-02T12:00:00-07:00",
+      "source_date": "2026-12-14T12:00:00-07:00",
       "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes"
     },
     "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": {
@@ -165,6 +173,7 @@
     "checked_sources": [
       "https://www.callofduty.com/blog",
       "https://www.callofduty.com/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
@@ -174,13 +183,13 @@
       "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "item_counts": {
-      "news": 16,
-      "patch": 33
+      "news": 17,
+      "patch": 34
     },
-    "last_success": "2026-12-14T10:17:10+00:00",
-    "observation_time": "2026-12-14T10:17:10+00:00",
+    "last_success": "2026-12-15T07:46:50+00:00",
+    "observation_time": "2026-12-15T07:46:50+00:00",
     "source_data_stale": false
   },
   "collection": {
@@ -193,9 +202,9 @@
     "last_catchup": "2026-12-11T01:47:27+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-14T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-15T00:00:00+00:00",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-14T00:00:00+00:00"
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-15T00:00:00+00:00"
     }
   },
   "created_at": "2026-11-08T20:41:46+00:00",
@@ -431,6 +440,36 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes#nov12",
       "summary": "Smoke Grenades and Smoke Wall. Aim assist is now disabled when shooting through smoke from Smoke Grenades and the Smoke Wall, even if gunfire or explosions open gaps in the smoke. Fixed an issue where players who Prestiged using the Classic Prestige track would not receive a prestige token. Fixed an issue where the Resurgence category button didn't show squad size (1–4) and player count (45). We're investigating an issue where armor pips in the s",
       "title": "Update detected — Call of Duty: Warzone Season 1 Patch Notes — THURSDAY NOVEMBER 12"
+    },
+    "273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98": {
+      "anchor": "dec14",
+      "article_title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes",
+      "author": "Infinity Ward",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "f4e460111ec6a22ef3cba5ae27d2ba6774fa51fa152cb1161d0e19380a0c4189",
+      "event_date": "2026-12-15T07:46:50+00:00",
+      "first_observed": "2026-12-15T07:46:50+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98",
+      "id": "273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Modern Warfare 4"
+      ],
+      "revision": false,
+      "section_key": "anchor:dec14",
+      "source_date": "2026-12-14",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec14",
+      "summary": "Fixed some issues where Prestige 10 challenges could fail to activate or track progress correctly. Fixed an issue where reward names could overlap with reward images on the Resolution: Kill Event Leaderboard. Fixed an issue where the Combat Axe could appear upside down in the Weapon preview. Fixed an issue where the Natural Concealment Event displayed an unintended widget. Fixed an issue where the Hybrid AR Scope had incorrect ADS zoom and ADS sp",
+      "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes — December 14, 2026"
     },
     "28926ad5885f94ca17248d128672e3ff5cf0c5bc31c298a0c21583ce343ef91a": {
       "anchor": "oct24",
@@ -811,6 +850,37 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes#nov2",
       "summary": "Fixed several stability and crash issues for a better experience across all modes. Reverted a temporary exploit mitigation that restores the 23% of dive’s intended velocity. Also fixed an issue that had allowed players to transition from prone to standing without intended animations. These server-side fixes introduce minor visual animation bugs that will be resolved in a future update. Fixed an exploit involving the JOKR Launcher by temporarily d",
       "title": "Call of Duty: Modern Warfare 4 Launch Patch Notes — November 2, 2026"
+    },
+    "6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689": {
+      "anchor": "",
+      "article_title": "Taking Call of Duty Storytelling into Bold New Territory",
+      "author": "The COD Intel Team",
+      "baseline": false,
+      "categories": [
+        "news",
+        "news-announcements"
+      ],
+      "digest": null,
+      "event_date": "2026-12-14T12:00:00-07:00",
+      "first_observed": "2026-12-15T07:46:50+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689",
+      "id": "6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg",
+      "image_type": "image/jpeg",
+      "kind": "news",
+      "page_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling",
+      "precision": "datetime",
+      "product_categories": [
+        "cod-intel",
+        "Modern Warfare 4"
+      ],
+      "revision": false,
+      "section_key": null,
+      "source_date": "2026-12-14T12:00:00-07:00",
+      "source_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling",
+      "summary": "Modern Warfare 4 redraws the line on how modern media portrays the North Korean regime.",
+      "title": "Taking Call of Duty Storytelling into Bold New Territory"
     },
     "6c0f264b707081b888795e96ee6a2fb15bb24560206e10e1a20c6311894e430c": {
       "anchor": "addnov5",
@@ -1646,8 +1716,9 @@
   },
   "feeds": {
     "news": {
-      "fingerprint": "b3c8ce5cac0ce83096599cb950acc35199aec956107ab8877b43d71f8988f149",
+      "fingerprint": "bda72311f73935f88084d75afd17071209225c6327c24b851dd2b4fe47fb6d91",
       "ids": [
+        "6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689",
         "cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b",
         "39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4",
         "8694b28d9a4d04f671cbc540694ddce2494fcb1d84a920a4c08f56d724027b7c",
@@ -1665,11 +1736,12 @@
         "3fb51f1cde4ff187f396d26ac45373f8757a45f9f595f9a2cf19ecb1aed4a895",
         "00eb2368a4095ef51514f0f55ddedf13b84a40c993ec367cd8e170eb6315d314"
       ],
-      "last_build": "2026-12-11T01:47:27+00:00"
+      "last_build": "2026-12-15T07:46:50+00:00"
     },
     "patch": {
-      "fingerprint": "f24cf34a8581ae709c1b37e4711bd9479dce3a1aa0f0ac694c5532f41cf12c71",
+      "fingerprint": "bbc55457ce2bed17df00a6862dbe329cbfb74f045f00298d7affc5a4e4364d41",
       "ids": [
+        "273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98",
         "b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c",
         "81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d",
         "5a4ac1b894ff4de48efb3788aeeab2f4c2566e13935fafae07aabaa1724cd553",
@@ -1704,13 +1776,14 @@
         "021b1e2443f5d9c80cd61104ce64a70bc4397c530a055f1f9d59999499a6b939",
         "004110105b90e68b91123f59a74fd380b0cf0115fcd5fd651cfd2c968393bb64"
       ],
-      "last_build": "2026-12-11T01:47:27+00:00"
+      "last_build": "2026-12-15T07:46:50+00:00"
     }
   },
   "image_types": {
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-001-TOUT_(2).jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-002-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-003-TOUT.jpg": "image/jpeg",
+    "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-EP-004.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/MW4-CODE-FORGED-IN-VALOR-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/eoy-2026/CODE-EOY-26-TOUT.jpg": "image/jpeg",
@@ -1731,14 +1804,6 @@
   },
   "initialized": true,
   "operational_history": [
-    {
-      "day": "2026-11-08",
-      "item_counts": {
-        "news": 10,
-        "patch": 14
-      },
-      "successful_source_checks": 22
-    },
     {
       "day": "2026-11-09",
       "item_counts": {
@@ -1970,6 +2035,14 @@
         "patch": 33
       },
       "successful_source_checks": 10
+    },
+    {
+      "day": "2026-12-15",
+      "item_counts": {
+        "news": 17,
+        "patch": 34
+      },
+      "successful_source_checks": 11
     }
   ],
   "parser_version": 2,
@@ -2029,6 +2102,22 @@
       "parser_version": 2,
       "precision": "date",
       "source_date": "2026-10-30"
+    },
+    "3385062ae590d3ee017c9a90d0cb5b1629d2d08097ab13841e95438e634302f6": {
+      "aliases": [],
+      "anchor": "dec14",
+      "digest": "f4e460111ec6a22ef3cba5ae27d2ba6774fa51fa152cb1161d0e19380a0c4189",
+      "digest_aliases": {},
+      "digests": [
+        "f4e460111ec6a22ef3cba5ae27d2ba6774fa51fa152cb1161d0e19380a0c4189"
+      ],
+      "first_observed": "2026-12-15T07:46:50+00:00",
+      "key": "anchor:dec14",
+      "label": "December 14, 2026",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "parser_version": 2,
+      "precision": "date",
+      "source_date": "2026-12-14"
     },
     "350f81cc3a0b6e81232a6fc6647baadcd136c7dc480f63c67ca3bb287a8f45d6": {
       "aliases": [

@@ -5,10 +5,23 @@
     <description>Dated update sections from current official Modern Warfare 4 and Warzone patch notes, with substantive revision tracking. Independently maintained RSS feeds of official Call of Duty content. Activision does not operate or endorse this hosting project.</description>
     <language>en-us</language>
     <atom:link href="https://ember-kace.github.io/cod-rss-feeds-v2/feeds/patch-updates.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 01:47:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:46:50 GMT</lastBuildDate>
     <ttl>15</ttl>
     <generator>Call of Duty Feed Desk</generator>
     <copyright>Original articles and artwork © Activision Publishing, Inc. Feed conversion independently operated.</copyright>
+    <item>
+      <title>MW4 patch update — December 14, 2026</title>
+      <link>https://ember-kace.github.io/cod-rss-feeds-v2/updates/273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98.html</link>
+      <guid isPermaLink="false">urn:cod-rss:273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98</guid>
+      <pubDate>Tue, 15 Dec 2026 07:46:50 GMT</pubDate>
+      <dc:creator>Infinity Ward</dc:creator>
+      <description><![CDATA[<p>Fixed some issues where Prestige 10 challenges could fail to activate or track progress correctly. Fixed an issue where reward names could overlap with reward images on the Resolution: Kill Event Leaderboard. Fixed an issue where the Combat Axe could appear upside down in the Weapon preview. Fixed an issue where the Natural Concealment Event…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" alt="MW4 patch update — December 14, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec14">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Fixed some issues where Prestige 10 challenges could fail to activate or track progress correctly. Fixed an issue where reward names could overlap with reward images on the Resolution: Kill Event Leaderboard. Fixed an issue where the Combat Axe could appear upside down in the Weapon preview. Fixed an issue where the Natural Concealment Event…</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" alt="MW4 patch update — December 14, 2026" /></p><p><a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec14">Read the official update</a></p>]]></content:encoded>
+      <category>Modern Warfare 4</category>
+      <category>Patch updates</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg"/>
+    </item>
     <item>
       <title>Warzone patch update — December 7, 2026</title>
       <link>https://ember-kace.github.io/cod-rss-feeds-v2/updates/b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c.html</link>
