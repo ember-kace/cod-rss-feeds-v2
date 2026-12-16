@@ -173,23 +173,21 @@
     "checked_sources": [
       "https://www.callofduty.com/blog",
       "https://www.callofduty.com/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland",
-      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
       "https://www.callofduty.com/patchnotes/2026/09/call-of-duty-black-ops-7-season-06-patch-notes",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
       "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "item_counts": {
       "news": 17,
-      "patch": 34
+      "patch": 35
     },
-    "last_success": "2026-12-15T07:46:50+00:00",
-    "observation_time": "2026-12-15T07:46:50+00:00",
+    "last_success": "2026-12-16T03:14:51+00:00",
+    "observation_time": "2026-12-16T03:14:51+00:00",
     "source_data_stale": false
   },
   "collection": {
@@ -202,9 +200,9 @@
     "last_catchup": "2026-12-11T01:47:27+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-15T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-16T00:00:00+00:00",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-15T00:00:00+00:00"
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-16T00:00:00+00:00"
     }
   },
   "created_at": "2026-11-08T20:41:46+00:00",
@@ -792,6 +790,36 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec7",
       "summary": "Christmas Truce - DMZ (New). Exfil with an enemy squad on the same chopper in DMZ PvP while both carrying a Lieutenant Dog Tag case, both squads receive the Printed Weapon Camo. Christmas Truce is in effect for the remainder of Season 1 Reloaded. Fixed an issue where Shared Camo Challenges could fail to display the associated Weapon name. Fixed an issue where the Containment Breach Weapon Sticker appeared stretched in previews. Fixed a visual iss",
       "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes — December 7, 2026"
+    },
+    "5d91012d094a1db747f3aa5cd0adc06e913a9be7cb2c931867f1a38618636db2": {
+      "anchor": "dec14",
+      "article_title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes",
+      "author": "Infinity Ward",
+      "baseline": false,
+      "categories": [
+        "patch-notes",
+        "season-1"
+      ],
+      "digest": "72fc6b14a5092844de08b89e3e307b568300f0eaf0fc1c484860c4e1ebee0528",
+      "event_date": "2026-12-16T03:14:51+00:00",
+      "first_observed": "2026-12-16T03:14:51+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:5d91012d094a1db747f3aa5cd0adc06e913a9be7cb2c931867f1a38618636db2",
+      "id": "5d91012d094a1db747f3aa5cd0adc06e913a9be7cb2c931867f1a38618636db2",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/mp/season-1/MW4-Patch-Notes-Tout-3.jpg",
+      "image_type": "image/jpeg",
+      "kind": "patch",
+      "page_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "precision": "date",
+      "product_categories": [
+        "Modern Warfare 4"
+      ],
+      "revision": true,
+      "section_key": "anchor:dec14",
+      "source_date": "2026-12-14",
+      "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#dec14",
+      "summary": "Fixed some issues where Prestige 10 challenges could fail to activate or track progress correctly. Fixed an issue where reward names could overlap with reward images on the Resolution: Kill Event Leaderboard. Fixed an issue where the Combat Axe could appear upside down in the Weapon preview. Fixed an issue where the Natural Concealment Event displayed an unintended widget. Fixed an issue where the Hybrid AR Scope had incorrect ADS zoom and ADS sp",
+      "title": "Update detected — Call of Duty: Modern Warfare 4 Season 1 Patch Notes — December 14, 2026"
     },
     "6181d78aa4d262928f68580f97d0f8e91cd4eff2c74d03ed6864395c87214c58": {
       "anchor": "",
@@ -1739,8 +1767,9 @@
       "last_build": "2026-12-15T07:46:50+00:00"
     },
     "patch": {
-      "fingerprint": "bbc55457ce2bed17df00a6862dbe329cbfb74f045f00298d7affc5a4e4364d41",
+      "fingerprint": "9356647a6a95f5792b719df26bb121ecec30120ad91ef5ccc01ee3a8b62b4e20",
       "ids": [
+        "5d91012d094a1db747f3aa5cd0adc06e913a9be7cb2c931867f1a38618636db2",
         "273ceca5482255212898f52e78e331f96772979927aa5163e2169175b5d02b98",
         "b05a6ba18748323baf81c444834576b3a21433e59fa5eea25f88a7c06d61ad0c",
         "81ee6c41d3c04ad4e9fca0d19226b88a6770310905ee11da8c3524437b7ca30d",
@@ -1776,7 +1805,7 @@
         "021b1e2443f5d9c80cd61104ce64a70bc4397c530a055f1f9d59999499a6b939",
         "004110105b90e68b91123f59a74fd380b0cf0115fcd5fd651cfd2c968393bb64"
       ],
-      "last_build": "2026-12-15T07:46:50+00:00"
+      "last_build": "2026-12-16T03:14:51+00:00"
     }
   },
   "image_types": {
@@ -1804,14 +1833,6 @@
   },
   "initialized": true,
   "operational_history": [
-    {
-      "day": "2026-11-09",
-      "item_counts": {
-        "news": 10,
-        "patch": 14
-      },
-      "successful_source_checks": 12
-    },
     {
       "day": "2026-11-10",
       "item_counts": {
@@ -2043,6 +2064,14 @@
         "patch": 34
       },
       "successful_source_checks": 11
+    },
+    {
+      "day": "2026-12-16",
+      "item_counts": {
+        "news": 17,
+        "patch": 35
+      },
+      "successful_source_checks": 9
     }
   ],
   "parser_version": 2,
@@ -2106,10 +2135,11 @@
     "3385062ae590d3ee017c9a90d0cb5b1629d2d08097ab13841e95438e634302f6": {
       "aliases": [],
       "anchor": "dec14",
-      "digest": "f4e460111ec6a22ef3cba5ae27d2ba6774fa51fa152cb1161d0e19380a0c4189",
+      "digest": "72fc6b14a5092844de08b89e3e307b568300f0eaf0fc1c484860c4e1ebee0528",
       "digest_aliases": {},
       "digests": [
-        "f4e460111ec6a22ef3cba5ae27d2ba6774fa51fa152cb1161d0e19380a0c4189"
+        "f4e460111ec6a22ef3cba5ae27d2ba6774fa51fa152cb1161d0e19380a0c4189",
+        "72fc6b14a5092844de08b89e3e307b568300f0eaf0fc1c484860c4e1ebee0528"
       ],
       "first_observed": "2026-12-15T07:46:50+00:00",
       "key": "anchor:dec14",
