@@ -5,10 +5,22 @@
     <description>Official Call of Duty articles tagged Modern Warfare 4, including shared MW4/Warzone announcements. Independently maintained RSS feeds of official Call of Duty content. Activision does not operate or endorse this hosting project.</description>
     <language>en-us</language>
     <atom:link href="https://ember-kace.github.io/cod-rss-feeds-v2/feeds/modern-warfare-4.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 07:46:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:49:55 GMT</lastBuildDate>
     <ttl>15</ttl>
     <generator>Call of Duty Feed Desk</generator>
     <copyright>Original articles and artwork © Activision Publishing, Inc. Feed conversion independently operated.</copyright>
+    <item>
+      <title>Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O'Hara</title>
+      <link>https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward</link>
+      <guid isPermaLink="false">urn:cod-rss:707907329776a8b493d3b8677907a548c4d776145eec4ea24471c1d709fb56aa</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 GMT</pubDate>
+      <dc:creator>COD Intel Team</dc:creator>
+      <description><![CDATA[<p>Go behind the scenes of Call of Duty’s post-launch evolution with live service content for players. Infinity Ward co-studio Head Jack O’Hara shares his experience navigating those challenges with Modern Warfare® 4.</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-005-Tout_WEBP.webp" alt="Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O&apos;Hara" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward">Read the official update</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Go behind the scenes of Call of Duty’s post-launch evolution with live service content for players. Infinity Ward co-studio Head Jack O’Hara shares his experience navigating those challenges with Modern Warfare® 4.</p><p><img src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-005-Tout_WEBP.webp" alt="Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O&apos;Hara" /></p><p><a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward">Read the official update</a></p>]]></content:encoded>
+      <category>Modern Warfare 4</category>
+      <media:content url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-005-Tout_WEBP.webp" medium="image" type="image/webp"/>
+      <media:thumbnail url="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-005-Tout_WEBP.webp"/>
+    </item>
     <item>
       <title>Taking Call of Duty Storytelling into Bold New Territory</title>
       <link>https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling</link>

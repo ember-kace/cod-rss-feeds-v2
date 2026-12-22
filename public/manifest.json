@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
-  "content_digest": "6ba5e9c4e642f257b46f16fc03a5abe8811b571538fe8fa875b6e3dde2a2de7e",
+  "content_digest": "a97cbc4e9cddf8b070f9de97d86dc987e2544936626285bd51d104bc5d13271b",
   "files": {
-    "feeds/modern-warfare-4.xml": "13538d72b99e34bec0e60e5f8fd5386c388a41ebf6a88bdb5d9fc74f4a1ffeef",
+    "feeds/modern-warfare-4.xml": "4243dc504e18b30defbc9b1ea5f65cb639a60f973dbaa891150d3f2bfbc84969",
     "feeds/patch-updates.xml": "cfe99b5a51cb1803f717239a5013f2905c590b9ba38912d5ec9f0721e3628a39",
-    "index.html": "2100ffb54ae81c402b7459a9ba32bd1f6e020c8a5a60789bd45a663fa68e3361",
+    "index.html": "ec6997e261e7ba2881d52154fd751fd27f8219ad3a490872e55f0ee73c434dcc",
     "updates/004110105b90e68b91123f59a74fd380b0cf0115fcd5fd651cfd2c968393bb64.html": "82e32979f33580b57f393d78e81ba59e362a1c7fbcbba5eee90e8a1abba91356",
     "updates/00ab9df7bef53f47732d3c107618acafd46fa4392dfb3e74fb5fecd523f34c93.html": "fa075e8f53251ce78a537eb6ea95dd68523737c1eb2180392e94438e99c3148d",
     "updates/021b1e2443f5d9c80cd61104ce64a70bc4397c530a055f1f9d59999499a6b939.html": "e4c9d68dc1ea53bde618f71e3f2d02e0f495c94718a406594612b91ba1fc3fa0",

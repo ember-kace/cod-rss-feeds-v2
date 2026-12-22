@@ -120,6 +120,14 @@
       "source_date": "2026-12-09T12:00:00-07:00",
       "title": "Thank You for Showing Up for Veterans in 2026"
     },
+    "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward": {
+      "aliases": [],
+      "first_observed": "2026-12-22T01:49:55+00:00",
+      "kind": "news",
+      "precision": "datetime",
+      "source_date": "2026-12-21T12:00:00-07:00",
+      "title": "Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O'Hara"
+    },
     "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling": {
       "aliases": [],
       "first_observed": "2026-12-15T07:46:50+00:00",
@@ -173,6 +181,7 @@
     "checked_sources": [
       "https://www.callofduty.com/blog",
       "https://www.callofduty.com/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland",
+      "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward",
       "https://www.callofduty.com/blog/modernwarfare4",
       "https://www.callofduty.com/blog/warzone",
       "https://www.callofduty.com/patchnotes",
@@ -181,13 +190,13 @@
       "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
       "https://www.callofduty.com/robots.txt"
     ],
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "item_counts": {
-      "news": 17,
+      "news": 18,
       "patch": 35
     },
-    "last_success": "2026-12-21T02:44:10+00:00",
-    "observation_time": "2026-12-21T02:44:10+00:00",
+    "last_success": "2026-12-22T01:49:55+00:00",
+    "observation_time": "2026-12-22T01:49:55+00:00",
     "source_data_stale": false
   },
   "collection": {
@@ -200,9 +209,9 @@
     "last_catchup": "2026-12-18T02:41:31+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-21T00:00:00+00:00",
+      "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-22T00:00:00+00:00",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes": "2026-12-02T00:00:00+00:00",
-      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-21T00:00:00+00:00"
+      "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes": "2026-12-22T00:00:00+00:00"
     }
   },
   "created_at": "2026-11-08T20:41:46+00:00",
@@ -936,6 +945,36 @@
       "source_url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes#addnov5",
       "summary": "Reduced maximum health in Hardcore modes from 30 to 22. Fixed an exploit that allowed players to attach Proximity Mines to Seeker Drones. Fixed an out-of-bounds exploit at Wolves Stadium in Combat Outpost. Fixed an issue where the Cronen Osprey equipped with the Helix MK. II Apex Attachment could clip through the player during Finishing Moves. Fixed an issue where Boksu Prime did not unlock after completing the Classic Prestige 10 Track. Fixed an",
       "title": "Call of Duty: Modern Warfare 4 Season 1 Patch Notes — November 5th, 2026"
+    },
+    "707907329776a8b493d3b8677907a548c4d776145eec4ea24471c1d709fb56aa": {
+      "anchor": "",
+      "article_title": "Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O'Hara",
+      "author": "COD Intel Team",
+      "baseline": false,
+      "categories": [
+        "features",
+        "features-enhancedIntel-interviews"
+      ],
+      "digest": null,
+      "event_date": "2026-12-21T12:00:00-07:00",
+      "first_observed": "2026-12-22T01:49:55+00:00",
+      "game": "Modern Warfare 4",
+      "guid": "urn:cod-rss:707907329776a8b493d3b8677907a548c4d776145eec4ea24471c1d709fb56aa",
+      "id": "707907329776a8b493d3b8677907a548c4d776145eec4ea24471c1d709fb56aa",
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-005-Tout_WEBP.webp",
+      "image_type": "image/webp",
+      "kind": "news",
+      "page_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward",
+      "precision": "datetime",
+      "product_categories": [
+        "Modern Warfare 4"
+      ],
+      "revision": false,
+      "section_key": null,
+      "source_date": "2026-12-21T12:00:00-07:00",
+      "source_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward",
+      "summary": "Go behind the scenes of Call of Duty’s post-launch evolution with live service content for players. Infinity Ward co-studio Head Jack O’Hara shares his experience navigating those challenges with Modern Warfare® 4.",
+      "title": "Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O'Hara"
     },
     "7a3d25cd9bc28ad8334bf62c18ad186d9b403bfdcd33ba1ecec4f05b8ef02f71": {
       "anchor": "",
@@ -1744,8 +1783,9 @@
   },
   "feeds": {
     "news": {
-      "fingerprint": "bda72311f73935f88084d75afd17071209225c6327c24b851dd2b4fe47fb6d91",
+      "fingerprint": "0be2bc002565f80491c9a7aa7e85b045c28f4d59376769971f4994e83d93523b",
       "ids": [
+        "707907329776a8b493d3b8677907a548c4d776145eec4ea24471c1d709fb56aa",
         "6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689",
         "cf67a2e751b484f80c9391cd53f50bc165a86aca53a0497658fb599c31146f1b",
         "39d5d3c6bfb6eed772e4ffafe7da9843faac12cc78cb4da7d38f8e563526f4e4",
@@ -1764,7 +1804,7 @@
         "3fb51f1cde4ff187f396d26ac45373f8757a45f9f595f9a2cf19ecb1aed4a895",
         "00eb2368a4095ef51514f0f55ddedf13b84a40c993ec367cd8e170eb6315d314"
       ],
-      "last_build": "2026-12-15T07:46:50+00:00"
+      "last_build": "2026-12-22T01:49:55+00:00"
     },
     "patch": {
       "fingerprint": "9356647a6a95f5792b719df26bb121ecec30120ad91ef5ccc01ee3a8b62b4e20",
@@ -1812,6 +1852,7 @@
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-001-TOUT_(2).jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-002-TOUT.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-INTEL-003-TOUT.jpg": "image/jpeg",
+    "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-005-Tout_WEBP.webp": "image/webp",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-006.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/cod-intel/COD-Intel-Tout-EP-004.jpg": "image/jpeg",
     "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/code/MW4-CODE-FORGED-IN-VALOR-TOUT.jpg": "image/jpeg",
@@ -1833,14 +1874,6 @@
   },
   "initialized": true,
   "operational_history": [
-    {
-      "day": "2026-11-15",
-      "item_counts": {
-        "news": 12,
-        "patch": 22
-      },
-      "successful_source_checks": 10
-    },
     {
       "day": "2026-11-16",
       "item_counts": {
@@ -2072,6 +2105,14 @@
         "patch": 35
       },
       "successful_source_checks": 9
+    },
+    {
+      "day": "2026-12-22",
+      "item_counts": {
+        "news": 18,
+        "patch": 35
+      },
+      "successful_source_checks": 10
     }
   ],
   "parser_version": 2,
