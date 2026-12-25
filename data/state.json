@@ -125,7 +125,7 @@
       "first_observed": "2026-12-22T01:49:55+00:00",
       "kind": "news",
       "precision": "datetime",
-      "source_date": "2026-12-21T12:00:00-07:00",
+      "source_date": "2026-12-22T10:00:00-07:00",
       "title": "Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O'Hara"
     },
     "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-storytelling": {
@@ -205,7 +205,7 @@
       "https://www.callofduty.com/blog/warzone": 289,
       "https://www.callofduty.com/patchnotes": 3
     },
-    "last_catchup": "2026-12-18T02:41:31+00:00",
+    "last_catchup": "2026-12-25T07:06:36+00:00",
     "patch_pages": {
       "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes": "2026-11-08T00:00:00+00:00",
       "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes": "2026-12-25T00:00:00+00:00",
@@ -970,7 +970,7 @@
       ],
       "revision": false,
       "section_key": null,
-      "source_date": "2026-12-21T12:00:00-07:00",
+      "source_date": "2026-12-22T10:00:00-07:00",
       "source_url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-cod-intel-infinity-ward",
       "summary": "Go behind the scenes of Call of Duty’s post-launch evolution with live service content for players. Infinity Ward co-studio Head Jack O’Hara shares his experience navigating those challenges with Modern Warfare® 4.",
       "title": "Behind the Mission: Inside Infinity Ward with Co-Studio Head Jack O'Hara"
@@ -1782,7 +1782,7 @@
   },
   "feeds": {
     "news": {
-      "fingerprint": "0be2bc002565f80491c9a7aa7e85b045c28f4d59376769971f4994e83d93523b",
+      "fingerprint": "3381cab03d453f4f94cdb17acf0f6901ca7132b77d8230fc778fbfaf2418e03c",
       "ids": [
         "707907329776a8b493d3b8677907a548c4d776145eec4ea24471c1d709fb56aa",
         "6a30b688d0646073b57358ec54041867b20cbfc0f85a81f816b0e600b09ef689",
@@ -1803,7 +1803,7 @@
         "3fb51f1cde4ff187f396d26ac45373f8757a45f9f595f9a2cf19ecb1aed4a895",
         "00eb2368a4095ef51514f0f55ddedf13b84a40c993ec367cd8e170eb6315d314"
       ],
-      "last_build": "2026-12-22T01:49:55+00:00"
+      "last_build": "2026-12-25T07:06:36+00:00"
     },
     "patch": {
       "fingerprint": "9356647a6a95f5792b719df26bb121ecec30120ad91ef5ccc01ee3a8b62b4e20",
